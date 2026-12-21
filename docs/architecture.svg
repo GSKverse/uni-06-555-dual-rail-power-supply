@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1078 202' width='1078' height='202' font-family='Segoe UI,Helvetica,Arial,sans-serif'>
+<style>.flow{stroke-dasharray:6 8;animation:dash 1.1s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.blk{animation:glow 3.6s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.88}50%{opacity:1}}.dot{animation:move 2.2s linear infinite}</style>
+<rect width='1078' height='202' rx='14' fill='#0b1220'/>
+<text x='539.0' y='34.0' font-size='18' text-anchor='middle' fill='#f8fafc' font-weight='600' >Dual-Rail Power Supply Using the 555 Timer: system architecture</text>
+<text x='539.0' y='56.0' font-size='12' text-anchor='middle' fill='#94a3b8' font-weight='400' >Single supply converted to a dual rail</text>
+<g class='blk' style='animation-delay:0.0s'><rect x='40' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#fbbf24' stroke-width='2'/></g>
+<text x='115.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Single +9 V</text>
+<text x='115.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >supply</text>
+<g class='blk' style='animation-delay:0.6s'><rect x='252' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#fbbf24' stroke-width='2'/></g>
+<text x='327.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >NE555 astable</text>
+<text x='327.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >≈7 kHz</text>
+<g class='blk' style='animation-delay:1.2s'><rect x='464' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#fbbf24' stroke-width='2'/></g>
+<text x='539.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Charge pump</text>
+<text x='539.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >C2 · D1 · D2</text>
+<g class='blk' style='animation-delay:1.7999999999999998s'><rect x='676' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#fbbf24' stroke-width='2'/></g>
+<text x='751.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >−V rail</text>
+<text x='751.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >reservoir C3</text>
+<g class='blk' style='animation-delay:2.4s'><rect x='888' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#fbbf24' stroke-width='2'/></g>
+<text x='963.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Arduino monitor</text>
+<text x='963.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >f · V+ · V− · reg</text>
+<path d='M190,107.0 C221.0,107.0 221.0,107.0 246,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M190,107.0 C221.0,107.0 221.0,107.0 246,107.0' fill='none' stroke='#fbbf24' stroke-width='2.4' style='animation-delay:0.0s'/>
+<polygon points='244,102.0 252,107.0 244,112.0' fill='#fbbf24'/>
+<path d='M402,107.0 C433.0,107.0 433.0,107.0 458,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M402,107.0 C433.0,107.0 433.0,107.0 458,107.0' fill='none' stroke='#fbbf24' stroke-width='2.4' style='animation-delay:0.3s'/>
+<polygon points='456,102.0 464,107.0 456,112.0' fill='#fbbf24'/>
+<path d='M614,107.0 C645.0,107.0 645.0,107.0 670,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M614,107.0 C645.0,107.0 645.0,107.0 670,107.0' fill='none' stroke='#fbbf24' stroke-width='2.4' style='animation-delay:0.6s'/>
+<polygon points='668,102.0 676,107.0 668,112.0' fill='#fbbf24'/>
+<path d='M826,107.0 C857.0,107.0 857.0,107.0 882,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M826,107.0 C857.0,107.0 857.0,107.0 882,107.0' fill='none' stroke='#fbbf24' stroke-width='2.4' style='animation-delay:0.8999999999999999s'/>
+<polygon points='880,102.0 888,107.0 880,112.0' fill='#fbbf24'/>
+</svg>
